@@ -1,0 +1,13 @@
+# Pythonのキャッシュ
+__pycache__/
+*.py[cod]
+
+# 仮想環境
+.venv/
+venv/
+env/
+
+# Streamlitの設定（APIキーが含まれる場合）
+.streamlit/secrets.toml
+.streamlit/config.toml
+

@@ -1,0 +1,14 @@
+[project]
+name = "history-study-app-2026"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "google-genai>=1.59.0",
+    "networkx>=3.6.1",
+    "openai-whisper>=20250625",
+    "pyvis-network>=0.0.6",
+    "streamlit>=1.53.0",
+    "streamlit-sortables>=0.3.1",
+]
