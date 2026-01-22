@@ -271,6 +271,8 @@ def show_voice_input():
                     # result = model.transcribe(tmp_path, language="ja",initial_prompt=history_terms)
                     result = get_cached_sound(tmp_path, history_terms)
                     st.session_state.user_written_ans = result["text"]
+                except Exception as e:
+                    st.error(f"音声解析中にエラーが発生しました: {e}")
                 finally:
                     if os.path.exists(tmp_path): os.remove(tmp_path)
         
